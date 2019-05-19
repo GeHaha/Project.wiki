@@ -4,7 +4,6 @@
 ### 配置环境
    * Python3.7（使用python mininmalmodbus模块进行）
    * PyQt5编写主界面
-![主界面](https://github.com/GeHaha/Project/blob/master/picture/child_ui.png)
    * Sqlite数据库存储数据
 ### 主要功能
    1. 读取光照度、湿度、温度、风速（没有采集风速的传感器，所以目前没数据）
